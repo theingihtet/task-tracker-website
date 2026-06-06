@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <div class="card">
+        <button class="theme-btn" onclick="toggleTheme()">🌓</button>
+
+        <h1>Task Planner</h1>
+
+        <!-- TIME FILTER -->
+        <div class="filters">
+            <button class="filter active" onclick="setFilter('today')">Today</button>
+            <button class="filter" onclick="setFilter('week')">Week</button>
+            <button class="filter" onclick="setFilter('month')">Month</button>
+        </div>
+
+        <!-- INPUT -->
+        <div class="input-box">
+            <input type="text" id="taskInput" placeholder="Task title...">
+            <input type="date" id="taskDate">
+            <input type="time" id="taskTime">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <!-- TASK LIST -->
+        <ul id="taskList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
